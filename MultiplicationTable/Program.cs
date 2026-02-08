@@ -5,11 +5,13 @@
         static void Main(string[] args)
         {
             int product = 0;
+            // variable for size of multiplication table
+            int tableSize = 12;
 
             // basic nested loop
-            for (int i = 1; i <=3; i++)
+            for (int i = 1; i <= tableSize; i++)
             {
-                for (int j = 1; j <= 3; j++)
+                for (int j = 1; j <= tableSize; j++)
                 {
                     product = i * j;
                     // pad to align the columns when double digits appear
