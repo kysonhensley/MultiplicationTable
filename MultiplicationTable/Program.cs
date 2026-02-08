@@ -1,4 +1,8 @@
-﻿
+﻿//Kyson Hensley
+//RCET2265
+//Spring 2026
+//MultiplicationTable Program
+//https://github.com/kysonhensley/MultiplicationTable.git
 
 namespace MultiplicationTable
 {
