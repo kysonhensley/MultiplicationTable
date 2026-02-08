@@ -1,4 +1,6 @@
-﻿namespace MultiplicationTable
+﻿
+
+namespace MultiplicationTable
 {
     internal class Program
     {
@@ -12,6 +14,17 @@
             //ask user for input of size of multiplication table
             Console.WriteLine("Enter the size of the multiplication table or press enter for default size:");
             userInput = Console.ReadLine();
+            Console.WriteLine($"You entered: {userInput}");
+
+            // if user pressed enter for default size, userInput = 12 otherwise, convert string input to int and assign to tableSize
+            if (string.IsNullOrEmpty(userInput))
+            {
+                tableSize = 12;
+            }
+            else
+            {
+                tableSize = int.Parse(userInput);
+            }
 
             // basic nested loop
             for (int i = 1; i <= tableSize; i++)
@@ -25,7 +38,9 @@
                 Console.WriteLine();
             }
 
-            Console.Read();
+            Console.WriteLine("Press enter to exit");
+
+            Console.ReadLine();
         }
     }
 }
