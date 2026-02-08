@@ -7,6 +7,11 @@
             int product = 0;
             // variable for size of multiplication table
             int tableSize = 12;
+            string userInput = "";
+
+            //ask user for input of size of multiplication table
+            Console.WriteLine("Enter the size of the multiplication table or press enter for default size:");
+            userInput = Console.ReadLine();
 
             // basic nested loop
             for (int i = 1; i <= tableSize; i++)
